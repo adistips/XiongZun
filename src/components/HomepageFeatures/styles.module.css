@@ -1,0 +1,16 @@
+.features {
+  padding: 3rem 0;
+  width: 100%;
+}
+
+.features :global(.row) {
+  display: flex;
+  justify-content: center;
+  
+}
+
+.featureSvg {
+  width: 500px;
+  height: auto;
+  max-width: 700%;
+}

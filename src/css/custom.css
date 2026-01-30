@@ -1,0 +1,48 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #1e2f49;
+  --ifm-color-primary-dark: #1e2f49;
+  --ifm-color-primary-darker: #1e2f49;
+  --ifm-color-primary-darkest: #1e2f49;
+  --ifm-color-primary-light: #1e2f49;
+  --ifm-color-primary-lighter: #1e2f49;
+  --ifm-color-primary-lightest: #1e2f49;
+  --ifm-code-font-size: 95%;
+  --ifm-footer-background-color: #1e2f49;
+  --docusaurus-highlighted-code-line-bg: rgba(223, 188, 188, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #abb6c5;
+  --ifm-color-primary-dark: #abb6c5;
+  --ifm-color-primary-darker: #abb6c5;
+  --ifm-color-primary-darkest: #abb6c5;
+  --ifm-color-primary-light: #abb6c5;
+  --ifm-color-primary-lighter: #abb6c5;
+  --ifm-color-primary-lightest: #abb6c5;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+/* Homepage description text */
+.homepage-description {
+  color: #ffffff; /* light mode */
+}
+
+/* Dark mode */
+[data-theme='dark'] .homepage-description {
+  color: #abb6c5;
+}
+.footer__copyright {
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+[data-theme='dark'] .footer__copyright {
+  color: #ffffff;
+}
